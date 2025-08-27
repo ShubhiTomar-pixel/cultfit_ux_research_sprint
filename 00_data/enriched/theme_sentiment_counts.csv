@@ -1,0 +1,181 @@
+theme,sentiment,count
+accessibility,negative,1
+accessibility,strong_negative,1
+ads_promotions,negative,7
+ads_promotions,strong negative,1
+ads_promotions,strong_negative,8
+ads_promotions,strong_positive,1
+advertisements,negative,1
+advertisements,strong_negative,1
+advertising,strongly_negative,1
+app_stability,negative,1
+app_stability,neutral,1
+app_update,negative,2
+app_update,strong_negative,2
+app_update,strongly negative,1
+booking_scheduling,negative,12
+booking_scheduling,neutral,1
+booking_scheduling,positive,5
+booking_scheduling,strong_negative,33
+booking_scheduling,strong_positive,2
+booking_scheduling,strongly negative,2
+booking_scheduling,strongly_negative,1
+bug,negative,1
+bug_glitch,negative,7
+bug_glitch,neutral,2
+bug_glitch,strong_negative,24
+bug_glitch,strongly negative,1
+center_discovery,strong_negative,3
+checkin_access_qr,negative,2
+checkin_access_qr,neutral,1
+checkin_access_qr,strong_negative,1
+coaching_quality,strong_negative,1
+content_feedback,neutral,1
+content_quality,negative,8
+content_quality,neutral,2
+content_quality,positive,14
+content_quality,strong_negative,12
+content_quality,strong_positive,12
+cultsport_orders,positive,1
+cultsport_orders,strong_negative,2
+cultsport_orders_returns,strong_negative,12
+cultsport_returns,strong_negative,1
+customer_support,negative,18
+customer_support,neutral,1
+customer_support,strong negative,3
+customer_support,strong_negative,128
+customer_support,strong_positive,1
+customer_support,strongly negative,1
+customer_support,strongly_negative,3
+data_privacy,negative,1
+device_compatibility,negative,1
+device_compatibility,neutral,2
+device_compatibility,strong_negative,3
+discoverability_navigation,negative,3
+discoverability_navigation,positive,1
+discoverability_navigation,strong_negative,5
+equipment_quality,strong_negative,1
+facility,strong_negative,1
+facility_accessibility,neutral,1
+facility_hygiene,strong_negative,1
+facility_management,strong_negative,2
+facility_quality,positive,1
+facility_quality,strong_negative,1
+feature_request,negative,1
+feature_request,positive,3
+fraud,strong_negative,1
+habit_motivation,negative,2
+habit_motivation,positive,21
+habit_motivation,strong_positive,48
+habit_motivation,strongly positive,2
+habit_motivation,strongly_positive,2
+health_safety,strong_negative,1
+home_workouts_video,negative,4
+home_workouts_video,strong_negative,3
+hygiene,negative,1
+hygiene,strong_negative,1
+location_gps,negative,5
+location_gps,neutral,1
+location_gps,positive,1
+location_gps,strong_negative,2
+logistics,strong negative,1
+logistics_fulfillment,negative,3
+logistics_fulfillment,strong_negative,14
+management,strong_negative,3
+membership,strongly_positive,1
+membership_subscription,negative,8
+membership_subscription,strong negative,1
+membership_subscription,strong_negative,50
+membership_subscription,strongly negative,1
+notifications,negative,1
+notifications_reminders,negative,4
+notifications_reminders,strong_negative,1
+onboarding_login,negative,1
+onboarding_login,neutral,1
+onboarding_login,strong_negative,1
+other,negative,3
+other,positive,25
+other,strong_negative,7
+other,strong_positive,8
+other,strongly_positive,1
+otp_verification,negative,1
+otp_verification,strong_negative,1
+payments,strong_negative,1
+payments_cards,negative,1
+payments_cards,positive,2
+payments_refunds,negative,1
+payments_refunds,strong_negative,16
+performance,negative,29
+performance,neutral,5
+performance,positive,1
+performance,strong negative,2
+performance,strong_negative,45
+performance,strongly negative,3
+performance,strongly_negative,1
+personalization,negative,1
+personalization,neutral,3
+personalization,positive,6
+personalization,strong_positive,1
+play_sports_facilities,negative,11
+play_sports_facilities,neutral,1
+play_sports_facilities,positive,2
+play_sports_facilities,strong_negative,53
+play_sports_facilities,strong_positive,4
+play_sports_facilities,strongly negative,1
+play_sports_facilities,strongly positive,1
+play_sports_facilities,strongly_negative,2
+policy,strongly negative,1
+policy_pricing,negative,10
+policy_pricing,strong negative,2
+policy_pricing,strong_negative,43
+policy_pricing,strongly_negative,2
+pricing,negative,1
+pricing,strong_negative,3
+pricing_value,negative,6
+pricing_value,neutral,2
+pricing_value,positive,2
+pricing_value,strong_negative,19
+pricing_value,strong_positive,2
+pricing_value,strongly_negative,1
+privacy,strong_negative,3
+quality,strong_negative,2
+refunds,strong_negative,1
+safety,strong_negative,2
+service_issue,strong_negative,10
+slot_availability,negative,4
+slot_availability,strong_negative,15
+social,strong_positive,1
+stability_crash,negative,11
+stability_crash,neutral,1
+stability_crash,strong negative,1
+stability_crash,strong_negative,25
+stability_crash,strongly negative,2
+stability_crash,strongly_negative,1
+streaks_gamification,neutral,1
+trainers_staff_experience,negative,5
+trainers_staff_experience,neutral,1
+trainers_staff_experience,positive,5
+trainers_staff_experience,strong negative,1
+trainers_staff_experience,strong_negative,32
+trainers_staff_experience,strong_positive,26
+trainers_staff_experience,strongly positive,4
+trainers_staff_experience,strongly_negative,2
+ui_ux,negative,13
+ui_ux,neutral,6
+ui_ux,positive,8
+ui_ux,strong_negative,22
+ui_ux,strong_positive,4
+ui_ux,strongly negative,1
+usability,negative,2
+usability,neutral,2
+usability,positive,2
+usability,strong negative,2
+usability,strong_negative,6
+usability_issue,negative,8
+usability_issue,neutral,3
+usability_issue,strong_negative,3
+waitlist,strong_negative,2
+waitlist,strongly_negative,1
+workout_programs,negative,1
+workout_programs,positive,1
+workout_programs,strong_negative,1
