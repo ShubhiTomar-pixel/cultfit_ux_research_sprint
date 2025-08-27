@@ -10,8 +10,7 @@ The sprint focuses on analyzing user engagement and experience issues through ap
 - Provided recommendations for improving onboarding, motivation loops, and premium feature adoption.
 
 ## Tech Stack
-- Python (data cleaning, analysis)
-- Jupyter Notebook (exploration, visualization)
+- Python (data scraping cleaning, analysis, exploration, visualization)
 - LLM-based review tagging (Nous Hermes 2 via LM Studio)
 
 ## Structure
